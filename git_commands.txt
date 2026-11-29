@@ -7,8 +7,7 @@ git commit -m added index.html  ---turn file staged to tracked
 git restore index.html    --restore the deleted file                                      
 git remote add origin https://github.com/virajpatil14/gi...
 git remote -v                                              
-git remote set-url origin https://ghp_avFP2ymc74Km5dG4d5...
-git remote -v                                              
+git remote set-url origin https://ghp_avFP2ymc74Km5dG4d5...                                          
 git push origin master                                     
 git push origin main                                                     
   
